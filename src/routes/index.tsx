@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import heroImg from "@/assets/hero-house.jpg";
+import heroAvif from "@/assets/hero-house.avif";
 import { ContactsSection } from "../components/contacts";
 import { Calculator } from "../components/calculator";
 import { ProcessTimeline } from "../components/process-timeline";
@@ -48,14 +49,17 @@ function HomePage() {
     <>
       {/* HERO */}
       <section className="relative isolate flex min-h-[calc(100svh-4.5rem)] items-end overflow-hidden bg-primary text-white">
-        <img
-          src={heroImg}
-          alt="Modernus mūrinis namas Lietuvos kaime auksinės valandos šviesoje"
-          width={1920}
-          height={1280}
-          fetchPriority="high"
-          className="absolute inset-0 -z-10 h-full w-full object-cover"
-        />
+        <picture>
+          <source srcSet={heroAvif} type="image/avif" />
+          <img
+            src={heroImg}
+            alt="Modernus mūrinis namas Lietuvos kaime auksinės valandos šviesoje"
+            width={1920}
+            height={1280}
+            fetchPriority="high"
+            className="absolute inset-0 -z-10 h-full w-full object-cover"
+          />
+        </picture>
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/90 via-black/45 to-black/15" />
 
         <div className="container-page animate-fade-in pt-40 pb-14 md:pb-20">
