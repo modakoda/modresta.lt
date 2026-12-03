@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+# Cloudflare rewrites mailto links to this URL, which returns 404 to crawlers
+Disallow: /cdn-cgi/l/email-protection
 
 Sitemap: https://modresta.lt/sitemap.xml
