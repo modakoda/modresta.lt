@@ -8,7 +8,7 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
     tanstackStart({
-      server: { entry: "server" },
+      server: { entry: "server", build: { inlineCss: true } },
       prerender: {
         enabled: true,
         crawlLinks: false, // single page; crawling turned #anchors into sitemap URLs
