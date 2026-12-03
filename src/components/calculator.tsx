@@ -56,13 +56,17 @@ export function Calculator() {
           {/* Area Slider */}
           <div className="space-y-4">
             <div className="flex justify-between items-end">
-              <label className="text-sm font-semibold tracking-tight text-foreground">
+              <label
+                htmlFor="plotas"
+                className="text-sm font-semibold tracking-tight text-foreground"
+              >
                 Bendras namo plotas:
               </label>
               <span className="font-display text-2xl font-bold text-accent">{area} m²</span>
             </div>
             <div className="relative flex items-center select-none">
               <input
+                id="plotas"
                 type="range"
                 min="80"
                 max="250"

@@ -119,7 +119,7 @@ export function ProcessTimeline() {
                 <div
                   key={step.number}
                   className={`relative z-10 transition-all duration-300 ${
-                    isSelected ? "scale-[1.01]" : "opacity-80 hover:opacity-100"
+                    isSelected ? "scale-[1.01]" : ""
                   }`}
                   onMouseEnter={() => setActiveStep(idx)}
                 >

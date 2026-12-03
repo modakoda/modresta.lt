@@ -47,7 +47,7 @@ export function ContactsSection() {
                 {CONTACT_INFO.phone.display}
               </p>
             </div>
-            <span className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-accent opacity-80 group-hover:opacity-100 transition-opacity">
+            <span className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-accent">
               Skambinti dabar{" "}
               <span className="transform transition-transform group-hover:translate-x-1">→</span>
             </span>
@@ -81,7 +81,7 @@ export function ContactsSection() {
                 {CONTACT_INFO.email.display}
               </p>
             </div>
-            <span className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-accent opacity-80 group-hover:opacity-100 transition-opacity">
+            <span className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-accent">
               Rašyti laišką{" "}
               <span className="transform transition-transform group-hover:translate-x-1">→</span>
             </span>

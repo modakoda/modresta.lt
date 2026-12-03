@@ -107,7 +107,7 @@ function HomePage() {
             { title: "12+ metų patirtis", desc: "Profesionali komanda ir patikrinti sprendimai" },
           ].map((t) => (
             <div key={t.title} className="border-t border-white/15 py-7 lg:pr-8">
-              <h3 className="font-display text-base font-semibold">{t.title}</h3>
+              <h2 className="font-display text-base font-semibold">{t.title}</h2>
               <p className="mt-1.5 text-sm text-primary-foreground/70">{t.desc}</p>
             </div>
           ))}
